@@ -351,6 +351,7 @@
 
 - [Basic Memory](https://github.com/basicmachines-co/basic-memory/blob/main/CLAUDE.md) by [basicmachines-co](https://github.com/basicmachines-co) - Presents an innovative AI-human collaboration framework with Model Context Protocol for bidirectional LLM-markdown communication and flexible knowledge structure for complex projects.
 - [claude-code-mcp-enhanced](https://github.com/grahama1970/claude-code-mcp-enhanced/blob/main/CLAUDE.md) by [grahama1970](https://github.com/grahama1970) - Provides detailed and emphatic instructions for Claude to follow as a coding agent, with testing guidance, code examples, and compliance checks.
+- [LLM Router](https://github.com/ypollak2/llm-router) by [ypollak2](https://github.com/ypollak2) - One MCP server for every AI model. Routes text, image, video, and audio tasks to 20+ providers (GPT-4o, Gemini, Perplexity, DALL-E, Flux, Runway, ElevenLabs) — automatically picking the best model based on task complexity and budget. Features a multi-layer auto-route hook (heuristic → Ollama → cheap API), prompt classification cache, structural context compaction, circuit breaker per provider, and session context injection across models. Saves 40–70% on API costs by matching task complexity to model capability. Install: `pip install claude-code-llm-router` or `claude plugin add ypollak2/llm-router`.
 
 <br>
 
